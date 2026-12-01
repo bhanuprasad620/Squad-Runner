@@ -1,0 +1,227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104c28b0618dae549bb2d38f6d15485f, type: 3}
+  m_Name: Level_08_Data
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  levelName: Level 8
+  difficulty: 7
+  startingSquadCount: 2
+  baseFollowerHealth: 100
+  baseSquadDamagePerMember: 10
+  useProceduralGeneration: 1
+  trackSegmentCount: 14
+  trackConfig:
+    segmentCount: 14
+    segmentLength: 20
+    trackWidth: 10
+    horizontalPlayableLimit: 4
+    trackTopY: 2
+    roadSurfaceY: 1.2
+    includeEndTower: 1
+    endTowerPosition: {x: -0.1, y: 1.2, z: 274.85}
+  gates: []
+  gatePairs:
+  - pairLabel: L8_Pair_0
+    zPosition: 24
+    laneOffsetX: 2.5
+    leftGate:
+      label: L8_Pair_0_L
+      gateType: 0
+      gateValue: 2
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+    rightGate:
+      label: L8_Pair_0_R
+      gateType: 1
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+  - pairLabel: L8_Pair_1
+    zPosition: 60
+    laneOffsetX: 2.5
+    leftGate:
+      label: L8_Pair_1_L
+      gateType: 0
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+    rightGate:
+      label: L8_Pair_1_R
+      gateType: 2
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+  - pairLabel: L8_Pair_2
+    zPosition: 106
+    laneOffsetX: 2.5
+    leftGate:
+      label: L8_Pair_2_L
+      gateType: 2
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+    rightGate:
+      label: L8_Pair_2_R
+      gateType: 2
+      gateValue: 3
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+  - pairLabel: L8_Pair_3
+    zPosition: 152
+    laneOffsetX: 2.5
+    leftGate:
+      label: L8_Pair_3_L
+      gateType: 0
+      gateValue: 2
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+    rightGate:
+      label: L8_Pair_3_R
+      gateType: 2
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+  - pairLabel: L8_Pair_4
+    zPosition: 206
+    laneOffsetX: 2.5
+    leftGate:
+      label: L8_Pair_4_L
+      gateType: 0
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+    rightGate:
+      label: L8_Pair_4_R
+      gateType: 1
+      gateValue: 5
+      position: {x: 0, y: 0, z: 0}
+      rotationY: 0
+      isTriggerOnly: 0
+      pairId: -1
+  coinClusters:
+  - startPosition: {x: 0, y: 0, z: 12}
+    coinCount: 7
+    spacing: 1.1
+    pattern: 0
+    coinValue: 4
+  - startPosition: {x: 0, y: 0, z: 42}
+    coinCount: 8
+    spacing: 1
+    pattern: 1
+    coinValue: 4
+  - startPosition: {x: 0, y: 0, z: 84}
+    coinCount: 8
+    spacing: 1
+    pattern: 2
+    coinValue: 4
+  - startPosition: {x: 0, y: 0, z: 140}
+    coinCount: 8
+    spacing: 1
+    pattern: 1
+    coinValue: 4
+  - startPosition: {x: 0, y: 0, z: 192}
+    coinCount: 8
+    spacing: 1
+    pattern: 2
+    coinValue: 4
+  tntPlacements:
+  - position: {x: -1.6, y: 0, z: 34}
+    damage: 100
+    explosionRadius: 3
+  - position: {x: 1.6, y: 0, z: 96}
+    damage: 100
+    explosionRadius: 3
+  - position: {x: -1.6, y: 0, z: 132}
+    damage: 100
+    explosionRadius: 3
+  - position: {x: 1.6, y: 0, z: 182}
+    damage: 100
+    explosionRadius: 3
+  movingObstacles:
+  - startPosition: {x: 0, y: 0, z: 50}
+    moveRangeX: 2.7
+    moveSpeed: 4
+    damageOnHit: 50
+  - startPosition: {x: 0, y: 0, z: 116}
+    moveRangeX: 2.7
+    moveSpeed: 4
+    damageOnHit: 50
+  - startPosition: {x: 0, y: 0, z: 170}
+    moveRangeX: 2.7
+    moveSpeed: 4
+    damageOnHit: 50
+  - startPosition: {x: 0, y: 0, z: 188}
+    moveRangeX: 2.7
+    moveSpeed: 4
+    damageOnHit: 50
+  normalEnemyWaves:
+  - position: {x: 0, y: 0, z: 72}
+    enemyCount: 5
+    healthPerEnemy: 180
+    damagePerEnemy: 22
+    attackInterval: 0.85
+  - position: {x: 0, y: 0, z: 160}
+    enemyCount: 5
+    healthPerEnemy: 190
+    damagePerEnemy: 22
+    attackInterval: 0.85
+  - position: {x: 0, y: 0, z: 218}
+    enemyCount: 5
+    healthPerEnemy: 200
+    damagePerEnemy: 22
+    attackInterval: 0.8
+  eliteEncounters:
+  - position: {x: 0, y: 0, z: 124}
+    health: 650
+    damage: 42
+    attackInterval: 0.8
+  - position: {x: 0, y: 0, z: 232}
+    health: 650
+    damage: 42
+    attackInterval: 0.8
+  miniBoss:
+    enabled: 1
+    position: {x: 0, y: 1.33, z: 246}
+    health: 1050
+    damage: 42
+    attackInterval: 0.8
+    combatRange: 1
+  finalBossPosition: {x: 0, y: 1.33, z: 262}
+  finalBossHealth: 5000
+  finalBossDamage: 68
+  finalBossAttackInterval: 0.7
+  finalBossCombatRange: 1
+  rewardConfig:
+    baseCompletionCoins: 600
+    coinsPerSurvivingMember: 20
+    bonusCoinsPerStar: 110
+    twoStarMinSurvivors: 18
+    threeStarMinSurvivors: 36

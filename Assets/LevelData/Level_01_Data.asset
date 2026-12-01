@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104c28b0618dae549bb2d38f6d15485f, type: 3}
+  m_Name: Level_01_Data
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  levelName: Level 1
+  difficulty: 0
+  startingSquadCount: 1
+  baseFollowerHealth: 100
+  baseSquadDamagePerMember: 10
+  trackSegmentCount: 8
+  trackConfig:
+    segmentCount: 8
+    segmentLength: 20
+    trackWidth: 10
+    horizontalPlayableLimit: 4
+    trackTopY: 2
+    includeEndTower: 1
+    endTowerPosition: {x: -0.1, y: 1.2, z: 154.85}
+  gates:
+  - label: Gates_multipier
+    gateType: 0
+    gateValue: 5
+    position: {x: -0.92, y: 2.33191, z: 17.45014}
+    rotationY: 0
+    isTriggerOnly: 1
+  - label: plus_5_block_
+    gateType: 1
+    gateValue: 5
+    position: {x: -2.5, y: 1.2, z: 22.5}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: minus_5_block_
+    gateType: 2
+    gateValue: 5
+    position: {x: 2.5, y: 1.2, z: 22.5}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: plus_5_block_ (1)
+    gateType: 1
+    gateValue: 5
+    position: {x: 0.37999994, y: 1.2, z: 41.39}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: plus_5_block_ (2)
+    gateType: 1
+    gateValue: 5
+    position: {x: -2.52, y: 1.2, z: 69.01}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: minus_5_block_ (2)
+    gateType: 2
+    gateValue: 5
+    position: {x: 2.48, y: 1.2, z: 69.01}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: minus_5_block_ (3)
+    gateType: 2
+    gateValue: 5
+    position: {x: -0.92, y: 1.2, z: 94.19}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: plus_5_block_ (4)
+    gateType: 1
+    gateValue: 5
+    position: {x: -2.52, y: 1.2, z: 121.19}
+    rotationY: 180
+    isTriggerOnly: 0
+  - label: minus_5_block_ (4)
+    gateType: 2
+    gateValue: 5
+    position: {x: 2.48, y: 1.2, z: 121.19}
+    rotationY: 180
+    isTriggerOnly: 0
+  coinClusters: []
+  tntPlacements: []
+  movingObstacles: []
+  normalEnemyWaves: []
+  eliteEncounters: []
+  miniBoss:
+    enabled: 0
+    position: {x: 0, y: 1.33, z: 80}
+    health: 250
+    damage: 15
+    attackInterval: 1
+    combatRange: 1
+  finalBossPosition: {x: -0.14813, y: 1.33, z: 145.9}
+  finalBossHealth: 500
+  finalBossDamage: 20
+  finalBossAttackInterval: 1
+  finalBossCombatRange: 1
+  rewardConfig:
+    baseCompletionCoins: 100
+    coinsPerSurvivingMember: 5
+    bonusCoinsPerStar: 25
+    twoStarMinSurvivors: 3
+    threeStarMinSurvivors: 8
