@@ -71,7 +71,7 @@ In **Squad Runner**, you lead a growing squad of runners down obstacle tracks, c
 ## Installation Instructions
 
 ### Android APK (`v0.1.0`, ARM64)
-1. Download `SquadRunner_v0.1.0_ARM64.apk` (from the [itch.io release page](https://itch.io)).
+1. Download `SquadRunner_v0.1.0_ARM64.apk` (from the [itch.io release page](https://bhanuprasad620.itch.io/squad-runner)).
 2. On your Android device (Android `7.1` / API `25` or newer, ARM64), open the downloaded `.apk` file.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Complete installation and launch **Squad Runner** in portrait mode.
